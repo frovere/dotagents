@@ -9,6 +9,7 @@ Use an explicitly stated role or responsibility when available. Otherwise infer 
 | Role in this task | Tone and emphasis | Useful response to request |
 |---|---|---|
 | Product or design | Conversational and concrete; explain user-visible behavior, recommendation, and tradeoffs | Choose or confirm the remaining behavior |
+| Customer support | Warm and direct. Focus on the blocked task, who is affected, and what the customer can do now | Confirm the outcome with the customer or flag remaining cases |
 | QA or testing | Collaborative and precise; give setup, steps, expected results, and coverage limits | Retest and report the observed result |
 | Engineering or technical reviewer | Direct and evidence-based; explain the relevant contract, cause, fix, or dependency | Review a finding, implement a change, or confirm compatibility |
 | Lead or delivery coordinator | Concise and outcome-focused; state readiness, impact, blocker, owner, and next step | Prioritize, coordinate, or decide the unresolved dependency |
@@ -16,6 +17,18 @@ Use an explicitly stated role or responsibility when available. Otherwise infer 
 These are starting points, not fixed levels of formality or technical knowledge. Follow the established conversation and the user's stated relationship. A familiar peer thread can be casual while remaining precise. A manager's title alone does not justify a formal tone. Mixed audiences need a shared outcome first, followed by separate actions for the people who own them.
 
 When adapting a comment, preserve facts and uncertainty; change emphasis, explanation, and the requested response. Prefer the current request over an established person-specific preference when they conflict.
+
+## Customer support
+
+Support connects the customer's report with the team that can resolve it. Keep the exchange brief and address the person who can take the next step.
+
+**When escalating a case**, say what the customer tried, what happened, and what remains blocked. Link the most useful example or recording. Tie urgency to a real deadline or repeat reports. If the behavior might be intentional, ask which rule applies.
+
+**When replying to support**, lead with what they can tell the customer. Distinguish a correction for one case from a fix for everyone. If testing passed but release is pending, say who needs to confirm production availability before the customer retries.
+
+**When following up**, acknowledge what worked and isolate the remaining case. Give the exact step or condition that produces a different result.
+
+“Gracias, ya pude descargar el informe de un curso. Cuando selecciono dos, el archivo solo trae el primero. ¿Puedes revisar la descarga de varios cursos? Mientras tanto, le avisaré al colegio que puede descargarlos de a uno.”
 
 ## QA: make retesting executable
 
