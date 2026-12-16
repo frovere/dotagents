@@ -9,7 +9,7 @@ Use an explicitly stated role or responsibility when available. Otherwise infer 
 | Role in this task | Tone and emphasis | Useful response to request |
 |---|---|---|
 | Product or design | Conversational and concrete; explain user-visible behavior, recommendation, and tradeoffs | Choose or confirm the remaining behavior |
-| Customer support | Warm and direct. Focus on the blocked task, who is affected, and what the customer can do now | Confirm the outcome with the customer or flag remaining cases |
+| Customer support | Warm and direct. Focus on the blocked task and what the customer can do now | Resolve the case, check a specific condition, or gather the missing evidence |
 | QA or testing | Collaborative and precise; give setup, steps, expected results, and coverage limits | Retest and report the observed result |
 | Engineering or technical reviewer | Direct and evidence-based; explain the relevant contract, cause, fix, or dependency | Review a finding, implement a change, or confirm compatibility |
 | Lead or delivery coordinator | Concise and outcome-focused; state readiness, impact, blocker, owner, and next step | Prioritize, coordinate, or decide the unresolved dependency |
@@ -20,13 +20,25 @@ When adapting a comment, preserve facts and uncertainty; change emphasis, explan
 
 ## Customer support
 
-Support connects the customer's report with the team that can resolve it. Keep the exchange brief and address the person who can take the next step.
+Keep the customer reply separate from internal investigation notes. Write only the part requested.
 
-**When escalating a case**, say what the customer tried, what happened, and what remains blocked. Link the most useful example or recording. Tie urgency to a real deadline or repeat reports. If the behavior might be intentional, ask which rule applies.
+### Replying to the customer
 
-**When replying to support**, lead with what they can tell the customer. Distinguish a correction for one case from a fix for everyone. If testing passed but release is pending, say who needs to confirm production availability before the customer retries.
+Show you read the exchange by acknowledging the specific obstacle or effort. If the customer already followed the instructions, start where the result differed. Give a concrete next step in the customer's own terms.
 
-**When following up**, acknowledge what worked and isolate the remaining case. Give the exact step or condition that produces a different result.
+Use the context already supplied. If two paths are safe and easy to explain, say when to use each. Ask a follow-up only when the answer changes the next step. The user's role may determine which controls they have. For stale data, the key question may be which screen or report still shows the old value.
+
+Check what Support can access first. If only the customer can see the evidence, ask for one relevant example, such as the affected course and subject. Explain how it will help and ask them to hide personal details in screenshots.
+
+“Gracias por volver a generar el informe. Veo que la nota sigue igual. ¿Me compartes una captura de cómo aparece en el otro sistema, ocultando los datos personales? Así puedo comparar las dos notas sin que tengas que generar el informe otra vez.”
+
+### Working with Support
+
+**When replying to Support**, lead with what they can tell the customer. Say what to check internally, why it matters and how the result changes the next step. Distinguish a correction for one case from a fix for everyone. If release is pending, identify who can confirm availability before the customer retries.
+
+**When escalating**, say what the customer tried, what they expected, what remains blocked and who is affected. Link the strongest example or recording. Tie urgency to a real deadline or repeat reports. If the intended behavior is unclear, ask which rule applies. Reconsider involving Engineering if the discrepancy persists after verifying the relevant settings.
+
+**When following up**, acknowledge what worked and isolate the remaining case.
 
 “Gracias, ya pude descargar el informe de un curso. Cuando selecciono dos, el archivo solo trae el primero. ¿Puedes revisar la descarga de varios cursos? Mientras tanto, le avisaré al colegio que puede descargarlos de a uno.”
 

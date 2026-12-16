@@ -12,7 +12,7 @@ Read the requested ticket or PR thread, its relevant replies, and any linked dec
 
 Identify the reader, their role in this task, the requested outcome, and whether the user requested a draft, an edit, or publication. Use an explicitly known role first; infer task ownership from the conversation when needed, without treating it as a confirmed job title. Reuse information and authorization already supplied. Ask only when an unresolved choice changes the meaning, recipient, destination, or permitted action.
 
-Read [readers.md](references/readers.md) when adapting a comment to a coworker role or a particular task. Its John/Jane Doe examples are fictional; determine the actual recipient and role from the current request and conversation.
+Read [readers.md](references/readers.md) for customer replies, internal support handoffs, or comments tailored to a coworker's role or task. Its examples are fictional. Determine the actual recipient and role from the current request and conversation.
 
 ## Choose the comment language
 
